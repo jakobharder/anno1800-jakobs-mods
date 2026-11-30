@@ -9,6 +9,7 @@ These are your options:
 - Subscribe at [Mod.io](https://mod.io/g/anno-1800/u/jakobscollection)
 - [Install manually](https://github.com/jakobharder/anno1800-mod-loader#mods) with downloads from
   - [Mod.io: all mods](https://mod.io/g/anno-1800/u/jakobscollection)
+  - [GitHub: Compact Menus](https://github.com/jakobharder/anno1800-compact-menus/releases)
   - [GitHub: Biogas Production](https://github.com/jakobharder/anno1800-biogas/releases)
   - [GitHub: Industrial Cities](https://github.com/jakobharder/anno1800-jakobs-mods/releases)
   - [GitHub: City Variations](https://github.com/jakobharder/anno1800-city-variations/releases)
@@ -199,6 +200,8 @@ Replaces electric wires and poles with lighter, less distracting models.
 ## `Compact Menus (Jakob)`
 
 Combine city construction menu icons into categories: tourists, public services, institutions, malls and administration.
+
+Sources and releases are maintained in [anno1800-compact-menus](https://github.com/jakobharder/anno1800-compact-menus).
 
 
 ## Build and Modify Yourself

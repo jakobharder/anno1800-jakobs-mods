@@ -36,7 +36,6 @@ const idsToPackage = [
   "jakob_new_world_cities",
   "jakob_industrial_cities",
   "jakob_Nates_Windmill",
-  "jakob_compact_menus",
   "disable-fertilities-jakob",
   "cheat-instant-residences-jakob"
 ];
