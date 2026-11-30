@@ -9,6 +9,7 @@ These are your options:
 - Subscribe at [Mod.io](https://mod.io/g/anno-1800/u/jakobscollection)
 - [Install manually](https://github.com/jakobharder/anno1800-mod-loader#mods) with downloads from
   - [Mod.io: all mods](https://mod.io/g/anno-1800/u/jakobscollection)
+  - [GitHub: Biogas Production](https://github.com/jakobharder/anno1800-biogas/releases)
   - [GitHub: Industrial Cities](https://github.com/jakobharder/anno1800-jakobs-mods/releases)
   - [GitHub: City Variations](https://github.com/jakobharder/anno1800-city-variations/releases)
   - [GitHub: New World Cities](https://github.com/jakobharder/anno1800-new-world-cities/releases)
@@ -192,6 +193,8 @@ Replaces electric wires and poles with lighter, less distracting models.
 ## `Biogas Production (Jakob)`
 
   Adds production to process dung from animal farms into gas.
+
+  Sources and releases are maintained in [anno1800-biogas](https://github.com/jakobharder/anno1800-biogas).
 
 ## `Compact Menus (Jakob)`
 
